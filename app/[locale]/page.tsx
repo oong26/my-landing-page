@@ -2,6 +2,8 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/navigation';
 
 // Types for projects
 interface WebProject {
@@ -30,7 +32,7 @@ const webProjects: WebProject[] = [
     id: 1,
     title: "Gadaiku Admin",
     year: "Current",
-    description: "Merancang dan memimpin tim teknis pada proses digitalisasi layanan gadai konvensional ke platform digital. Membangun sistem administrasi (CMS) menggunakan Laravel 12 dan React untuk manajemen layanan gadai.",
+    description: "Projects.web.1.description",
     tech: ["PHP", "Javascript", "Typescript"],
     framework: "Laravel, React",
     database: "PostgreSQL",
@@ -39,7 +41,7 @@ const webProjects: WebProject[] = [
     id: 2,
     title: "Sosio Apps Admin",
     year: "2024",
-    description: "Membangun dan mengelola infrastruktur backend menggunakan Laravel 10 untuk mendukung ekosistem SOSIO. Mengintegrasikan arsitektur microservices dengan Python (Flask) untuk analisis sentimen dan layanan Golang untuk klasifikasi pesan.",
+    description: "Projects.web.2.description",
     tech: ["PHP", "Go", "Python"],
     framework: "Laravel, Flask",
     database: "MySQL",
@@ -48,7 +50,7 @@ const webProjects: WebProject[] = [
     id: 3,
     title: "HRMS (Human Capital System)",
     year: "2023",
-    description: "Aplikasi perangkat lunak yang membantu organisasi mengelola semua fungsi HR mulai dari perekrutan dan orientasi hingga pensiun. Termasuk fitur penggajian karyawan beserta perhitungan PPh 21.",
+    description: "Projects.web.3.description",
     tech: ["PHP", "Laravel"],
     framework: "Laravel",
     database: "MySQL",
@@ -57,7 +59,7 @@ const webProjects: WebProject[] = [
     id: 4,
     title: "Pincetar",
     year: "2023",
-    description: "Sistem yang digunakan di BPR Jatim atau Bank UMKM Jatim untuk mengelola data pengajuan pinjaman dari nasabah. Termasuk proses perhitungan skor dan approval untuk setiap pengajuan.",
+    description: "Projects.web.4.description",
     tech: ["PHP", "Laravel"],
     framework: "Laravel",
     database: "MySQL",
@@ -66,7 +68,7 @@ const webProjects: WebProject[] = [
     id: 5,
     title: "Datawarehouse (DWH)",
     year: "2023",
-    description: "Sistem turunan dari Pincetar untuk mengelola pengajuan kredit KKB (Kredit Kendaraan Bermotor). Terdapat fitur asuransi dengan alur registrasi, pengajuan klaim, pembayaran premi hingga pembatalan.",
+    description: "Projects.web.5.description",
     tech: ["PHP", "Laravel"],
     framework: "Laravel",
     database: "MySQL",
@@ -75,7 +77,7 @@ const webProjects: WebProject[] = [
     id: 6,
     title: "Sistem Akuntansi",
     year: "2023",
-    description: "Sistem akuntansi untuk mengelola, mencatat, dan melaporkan transaksi keuangan perusahaan. Fitur utama termasuk penulisan jurnal untuk Kas, Bank, dan Memorial serta fitur General Ledger dan laporan keuangan.",
+    description: "Projects.web.6.description",
     tech: ["Python", "Django"],
     framework: "Django",
     database: "MySQL",
@@ -84,7 +86,7 @@ const webProjects: WebProject[] = [
     id: 7,
     title: "IPM (Indeks Pembangunan Manusia)",
     year: "2021",
-    description: "Sistem untuk mengukur capaian pembangunan manusia berdasarkan kualitas hidup. Digunakan oleh Pemprov Jatim untuk mempermudah pendataan serta perhitungan nilai IPM.",
+    description: "Projects.web.7.description",
     tech: ["PHP", "Laravel"],
     framework: "Laravel",
     database: "MySQL",
@@ -93,7 +95,7 @@ const webProjects: WebProject[] = [
     id: 8,
     title: "Si Pantau Balita Backoffice",
     year: "2021",
-    description: "Sistem untuk memantau pertumbuhan balita. Memudahkan karyawan puskesmas melakukan monitoring data yang telah diinputkan melalui sistem berbasis mobile.",
+    description: "Projects.web.8.description",
     tech: ["PHP", "Laravel"],
     framework: "Laravel",
     database: "MySQL",
@@ -102,7 +104,7 @@ const webProjects: WebProject[] = [
     id: 9,
     title: "Backoffice Pengajuan Pinjaman",
     year: "2020",
-    description: "Admin panel berbasis website untuk mengelola data-data pengajuan pinjaman dari calon nasabah.",
+    description: "Projects.web.9.description",
     tech: ["PHP", "Laravel"],
     framework: "Laravel",
     database: "MySQL",
@@ -111,7 +113,7 @@ const webProjects: WebProject[] = [
     id: 10,
     title: "POS Apotek",
     year: "2019",
-    description: "Sistem Point of Sale untuk apotek yang berada di Kabupaten Bondowoso Provinsi Jawa Timur. Memberikan kemudahan untuk apoteker dalam manajemen stok obat dan transaksi.",
+    description: "Projects.web.10.description",
     tech: ["PHP", "CodeIgniter 3"],
     framework: "CodeIgniter 3",
     database: "MySQL",
@@ -120,7 +122,7 @@ const webProjects: WebProject[] = [
     id: 11,
     title: "Tapelabu",
     year: "2019",
-    description: "Aplikasi berbasis website yang berfungsi sebagai pengingat/reminder ibu hamil untuk meminum obat. Pengingat dikirimkan ke masing-masing pasien menggunakan Whatsapp secara otomatis.",
+    description: "Projects.web.11.description",
     tech: ["PHP", "Laravel", "Node.js"],
     framework: "Laravel",
     database: "MySQL",
@@ -132,7 +134,7 @@ const mobileProjects: MobileProject[] = [
     id: 1,
     title: "Sosio Apps",
     year: "2024",
-    description: "Mengembangkan dan mengoptimalkan aplikasi mobile SOSIO untuk manajemen stakeholder yang efisien. Bertanggung jawab dalam implementasi fitur Komunikasi dan Site Tension untuk monitoring aktivitas secara real-time.",
+    description: "Projects.mobile.1.description",
     tech: ["Dart", "Flutter"],
     framework: "Flutter",
     platform: "iOS & Android",
@@ -141,7 +143,7 @@ const mobileProjects: MobileProject[] = [
     id: 2,
     title: "Go-Shuttle",
     year: "2022",
-    description: "Aplikasi yang memudahkan pengguna untuk melakukan pemesanan tiket travel. Aplikasi ini digunakan oleh perusahaan Go-Shuttle yang terletak di Kota Bandung.",
+    description: "Projects.mobile.2.description",
     tech: ["Dart", "Flutter"],
     framework: "Flutter",
     platform: "iOS & Android",
@@ -150,7 +152,7 @@ const mobileProjects: MobileProject[] = [
     id: 3,
     title: "SI GABAN BPBD Bondowoso",
     year: "2021",
-    description: "Aplikasi mitigasi kebencanaan yang fokus pada platform mobile. Masyarakat dapat mendapatkan informasi mengenai kebencanaan dan melaporkan kejadian bencana alam kepada BPBD Bondowoso.",
+    description: "Projects.mobile.3.description",
     tech: ["Dart", "Flutter"],
     framework: "Flutter",
     platform: "Google Play",
@@ -159,7 +161,7 @@ const mobileProjects: MobileProject[] = [
     id: 4,
     title: "Finandly",
     year: "2021",
-    description: "Aplikasi mobile untuk setiap individu melakukan mencatatan keuangan pribadi. Juga terdapat fitur untuk mencapai target/goals dari tiap individu dan artikel tentang ekonomi.",
+    description: "Projects.mobile.4.description",
     tech: ["Dart", "Flutter"],
     framework: "Flutter",
     platform: "iOS & Android",
@@ -168,7 +170,7 @@ const mobileProjects: MobileProject[] = [
     id: 5,
     title: "Si Pantau Balita",
     year: "2021",
-    description: "Sistem android untuk masyarakat melakukan pengecekan status gizi pada balita. Menggunakan metode perhitungan forward chaining untuk melakukan proses pendeteksian status gizi.",
+    description: "Projects.mobile.5.description",
     tech: ["Java", "Android"],
     framework: "Native Java",
     platform: "Android",
@@ -177,7 +179,7 @@ const mobileProjects: MobileProject[] = [
     id: 6,
     title: "Pengajuan Kredit BPR",
     year: "2020",
-    description: "Aplikasi yang memudahkan nasabah dari Bank UMKM Jatim yang ingin melakukan pengajuan kredit secara online. Yaitu dengan hanya menggunakan sebuah handphone pengguna sudah bisa melakukan pinjaman.",
+    description: "Projects.mobile.6.description",
     tech: ["Dart", "Flutter"],
     framework: "Flutter",
     platform: "iOS & Android",
@@ -186,7 +188,7 @@ const mobileProjects: MobileProject[] = [
     id: 7,
     title: "Gianesia",
     year: "2020",
-    description: "Aplikasi untuk membantu kita melakukan meditasi. Di dalam aplikasi ini terdapat audio pendukung untuk pengguna yang ingin bermeditasi tapi sulit untuk melakukannya.",
+    description: "Projects.mobile.7.description",
     tech: ["Dart", "Flutter"],
     framework: "Flutter",
     platform: "iOS & Android",
@@ -195,7 +197,7 @@ const mobileProjects: MobileProject[] = [
     id: 8,
     title: "BCD19",
     year: "2020",
-    description: "Aplikasi Android yang berfungsi sebagai penyedia informasi terbaru tentang Covid yang berada di Kabupaten Bondowoso. Digunakan oleh DINKES Bondowoso untuk update mengenai data covid19.",
+    description: "Projects.mobile.8.description",
     tech: ["Java", "Android"],
     framework: "Native Java",
     platform: "Android",
@@ -204,7 +206,7 @@ const mobileProjects: MobileProject[] = [
     id: 9,
     title: "Griya Child",
     year: "2020",
-    description: "Aplikasi untuk mendeteksi tumbuh kembang anak yang disertai dengan stimulasi dan intervensi. Aplikasi ini berguna untuk mengecek status gizi anak dan melihat riwayat tumbuh kembang anak.",
+    description: "Projects.mobile.9.description",
     tech: ["Java", "Android"],
     framework: "Native Java",
     platform: "Google Play",
@@ -223,6 +225,9 @@ function ProjectDialog({
   isOpen: boolean;
   onClose: () => void;
 }) {
+  const t = useTranslations('Common');
+  const tProjects = useTranslations();
+  
   if (!isOpen || !project) return null;
 
   const isWeb = type === "web";
@@ -293,10 +298,10 @@ function ProjectDialog({
           {/* Description */}
           <div className="mb-6">
             <h3 className="text-sm font-semibold text-stone-500 uppercase tracking-wide mb-2">
-              Description
+              {t('description')}
             </h3>
             <p className="text-stone-700 text-lg leading-relaxed">
-              {project.description}
+              {tProjects(project.description)}
             </p>
           </div>
 
@@ -304,13 +309,13 @@ function ProjectDialog({
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             <div className="bg-stone-50 rounded-xl p-4">
               <h3 className="text-sm font-semibold text-stone-500 uppercase tracking-wide mb-2">
-                Framework
+                {t('framework')}
               </h3>
               <p className="text-stone-900 font-medium">{project.framework}</p>
             </div>
             <div className="bg-stone-50 rounded-xl p-4">
               <h3 className="text-sm font-semibold text-stone-500 uppercase tracking-wide mb-2">
-                {isWeb ? "Database" : "Platform"}
+                {isWeb ? t('database') : t('platform')}
               </h3>
               <p className="text-stone-900 font-medium">
                 {isWeb ? webProject.database : mobileProject.platform}
@@ -321,7 +326,7 @@ function ProjectDialog({
           {/* Tech Stack */}
           <div>
             <h3 className="text-sm font-semibold text-stone-500 uppercase tracking-wide mb-3">
-              Tech Stack
+              {t('techStack')}
             </h3>
             <div className="flex flex-wrap gap-2">
               {project.tech.map((tech, idx) => (
@@ -360,6 +365,8 @@ function GalleryDialog({
   onNext: () => void;
   onGoToPage: (page: number) => void;
 }) {
+  const t = useTranslations('GalleryDialog');
+
   if (!isOpen || currentPage === null) return null;
 
   const totalPages = 12;
@@ -382,7 +389,7 @@ function GalleryDialog({
           <div className="flex items-center gap-3">
             <div className="px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20">
               <span className="text-white font-medium">
-                Page {currentPage} <span className="text-white/60">of {totalPages}</span>
+                {t('pageOf', { current: currentPage, total: totalPages })}
               </span>
             </div>
           </div>
@@ -455,6 +462,17 @@ function GalleryDialog({
 }
 
 export default function Home() {
+  const t = useTranslations();
+  const tNav = useTranslations('Navigation');
+  const tHero = useTranslations('Hero');
+  const tSkills = useTranslations('Skills');
+  const tWeb = useTranslations('WebProjectsSection');
+  const tMobile = useTranslations('MobileProjectsSection');
+  const tGallery = useTranslations('PortfolioGallery');
+  const tAbout = useTranslations('About');
+  const tContact = useTranslations('Contact');
+  const tFooter = useTranslations('Footer');
+  
   const [selectedProject, setSelectedProject] = useState<
     WebProject | MobileProject | null
   >(null);
@@ -536,34 +554,45 @@ export default function Home() {
                 className="text-stone-600 hover:text-[#c2410c] font-medium transition-colors"
                 href="#skills"
               >
-                Skills
+                {tNav('skills')}
               </a>
               <a
                 className="text-stone-600 hover:text-[#c2410c] font-medium transition-colors"
                 href="#web-projects"
               >
-                Web Projects
+                {tNav('webProjects')}
               </a>
               <a
                 className="text-stone-600 hover:text-[#c2410c] font-medium transition-colors"
                 href="#mobile-projects"
               >
-                Mobile Projects
+                {tNav('mobileProjects')}
               </a>
               <a
                 className="text-stone-600 hover:text-[#c2410c] font-medium transition-colors"
                 href="#about"
               >
-                About
+                {tNav('about')}
               </a>
               <a
                 className="px-4 py-2 rounded-full bg-[#c2410c] text-white font-medium hover:bg-orange-700 transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
                 href="#contact"
               >
-                Contact Me
+                {tNav('contact')}
               </a>
+              {/* Language Switcher */}
+              <div className="flex items-center space-x-2 border-l border-stone-200 pl-4 ml-2">
+                <Link href="/" locale="en" className="text-sm font-medium hover:text-[#c2410c] transition-colors">EN</Link>
+                <span className="text-stone-300">|</span>
+                <Link href="/" locale="id" className="text-sm font-medium hover:text-[#c2410c] transition-colors">ID</Link>
+              </div>
             </div>
-            <div className="md:hidden flex items-center">
+            <div className="md:hidden flex items-center gap-4">
+              <div className="flex items-center space-x-2">
+                <Link href="/" locale="en" className="text-sm font-medium hover:text-[#c2410c] transition-colors">EN</Link>
+                <span className="text-stone-300">|</span>
+                <Link href="/" locale="id" className="text-sm font-medium hover:text-[#c2410c] transition-colors">ID</Link>
+              </div>
               <button className="text-stone-600 hover:text-[#c2410c] focus:outline-none">
                 <span className="material-icons-outlined text-2xl">menu</span>
               </button>
@@ -595,32 +624,35 @@ export default function Home() {
           </div>
           <div className="inline-flex items-center px-3 py-1 rounded-full bg-orange-50 border border-orange-200 text-sm font-medium text-stone-600 mb-6">
             <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
-            Available for freelance projects
+            {tHero('available')}
           </div>
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-6 text-center">
-            <span className="block text-stone-900">Backend &amp; Mobile</span>
+            <span className="block text-stone-900">{tHero('rolePrefix')}</span>
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#c2410c] to-orange-500">
-              Developer
+              {tHero('roleSuffix')}
             </span>
           </h1>
-          <p className="mt-4 max-w-2xl mx-auto text-xl text-stone-600 text-center">
-            I architect scalable backends with{" "}
-            <span className="text-stone-900 font-semibold">Laravel</span> and
-            build native mobile experiences using{" "}
-            <span className="text-stone-900 font-semibold">Flutter</span>.
-          </p>
+          <p className="mt-4 max-w-2xl mx-auto text-xl text-stone-600 text-center"
+             dangerouslySetInnerHTML={{
+               __html: tHero.raw('description')
+                 .replace('<strongLaravel>', '<span class="text-stone-900 font-semibold">')
+                 .replace('</strongLaravel>', '</span>')
+                 .replace('<strongFlutter>', '<span class="text-stone-900 font-semibold">')
+                 .replace('</strongFlutter>', '</span>')
+             }}
+          />
           <div className="mt-10 flex justify-center gap-4">
             <a
               className="px-8 py-3.5 rounded-lg bg-[#c2410c] text-white font-bold text-lg hover:bg-orange-700 transition-all shadow-lg shadow-orange-500/30"
               href="#web-projects"
             >
-              View My Work
+              {tHero('viewWork')}
             </a>
             <a
               className="px-8 py-3.5 rounded-lg bg-white border border-stone-200 text-stone-700 font-bold text-lg hover:bg-orange-50 transition-all"
               href="#contact"
             >
-              Contact Me
+              {tHero('contactMe')}
             </a>
           </div>
         </div>
@@ -634,10 +666,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl font-bold text-stone-900">
-              Technical Expertise
+              {tSkills('title')}
             </h2>
             <p className="mt-4 text-stone-600">
-              Core technologies I use to build robust solutions.
+              {tSkills('subtitle')}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5 gap-6">
@@ -646,10 +678,9 @@ export default function Home() {
               <div className="w-14 h-14 rounded-lg bg-red-100 flex items-center justify-center mb-4 text-red-600 group-hover:scale-110 transition-transform">
                 <span className="material-icons-outlined text-3xl">dns</span>
               </div>
-              <h3 className="text-xl font-bold text-stone-900 mb-2">Laravel</h3>
+              <h3 className="text-xl font-bold text-stone-900 mb-2">{tSkills('laravel.title')}</h3>
               <p className="text-sm text-stone-600">
-                Expert in building RESTful APIs, Eloquent ORM, and scalable PHP
-                backends. 11+ projects delivered.
+                {tSkills('laravel.desc')}
               </p>
             </div>
             {/* Django */}
@@ -659,10 +690,9 @@ export default function Home() {
                   terminal
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-stone-900 mb-2">Django</h3>
+              <h3 className="text-xl font-bold text-stone-900 mb-2">{tSkills('django.title')}</h3>
               <p className="text-sm text-stone-600">
-                Python-based development with MVT architecture and Django ORM for complex
-                accounting systems.
+                {tSkills('django.desc')}
               </p>
             </div>
             {/* Native Java */}
@@ -673,11 +703,10 @@ export default function Home() {
                 </span>
               </div>
               <h3 className="text-xl font-bold text-stone-900 mb-2">
-                Native Java
+                {tSkills('nativeJava.title')}
               </h3>
               <p className="text-sm text-stone-600">
-                Deep knowledge of Android SDK with 3+ apps published including
-                Griya Child on Google Play.
+                {tSkills('nativeJava.desc')}
               </p>
             </div>
             {/* Flutter */}
@@ -687,10 +716,9 @@ export default function Home() {
                   smartphone
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-stone-900 mb-2">Flutter</h3>
+              <h3 className="text-xl font-bold text-stone-900 mb-2">{tSkills('flutter.title')}</h3>
               <p className="text-sm text-stone-600">
-                Cross-platform mobile apps with beautiful UIs. 6+ Flutter apps
-                including Sosio Apps and Go-Shuttle.
+                {tSkills('flutter.desc')}
               </p>
             </div>
             {/* MySQL */}
@@ -700,10 +728,9 @@ export default function Home() {
                   storage
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-stone-900 mb-2">MySQL</h3>
+              <h3 className="text-xl font-bold text-stone-900 mb-2">{tSkills('mysql.title')}</h3>
               <p className="text-sm text-stone-600">
-                Relational database management with query optimization, indexing,
-                and data modeling expertise.
+                 {tSkills('mysql.desc')}
               </p>
             </div>
             {/* PostgreSQL */}
@@ -713,10 +740,9 @@ export default function Home() {
                   table_chart
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-stone-900 mb-2">PostgreSQL</h3>
+              <h3 className="text-xl font-bold text-stone-900 mb-2">{tSkills('postgresql.title')}</h3>
               <p className="text-sm text-stone-600">
-                Advanced PostgreSQL features including JSON support, complex queries,
-                and high-performance databases.
+                 {tSkills('postgresql.desc')}
               </p>
             </div>
             {/* Web Deployment */}
@@ -726,10 +752,9 @@ export default function Home() {
                   cloud_upload
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-stone-900 mb-2">Web Deployment</h3>
+              <h3 className="text-xl font-bold text-stone-900 mb-2">{tSkills('webDeployment.title')}</h3>
               <p className="text-sm text-stone-600">
-                Server configuration, CI/CD pipelines, and deployment to VPS,
-                shared hosting, and cloud platforms.
+                 {tSkills('webDeployment.desc')}
               </p>
             </div>
             {/* Docker */}
@@ -739,10 +764,9 @@ export default function Home() {
                   inventory_2
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-stone-900 mb-2">Docker</h3>
+              <h3 className="text-xl font-bold text-stone-900 mb-2">{tSkills('docker.title')}</h3>
               <p className="text-sm text-stone-600">
-                Basic containerization with Docker and Docker Compose for
-                development and deployment environments.
+                 {tSkills('docker.desc')}
               </p>
             </div>
             {/* Play Store Deployment */}
@@ -752,10 +776,9 @@ export default function Home() {
                   shop
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-stone-900 mb-2">Play Store</h3>
+              <h3 className="text-xl font-bold text-stone-900 mb-2">{tSkills('playStore.title')}</h3>
               <p className="text-sm text-stone-600">
-                Android app publishing including signing, listing optimization,
-                and release management on Google Play.
+                 {tSkills('playStore.desc')}
               </p>
             </div>
             {/* App Store Deployment */}
@@ -765,10 +788,9 @@ export default function Home() {
                   apple
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-stone-900 mb-2">App Store</h3>
+              <h3 className="text-xl font-bold text-stone-900 mb-2">{tSkills('appStore.title')}</h3>
               <p className="text-sm text-stone-600">
-                iOS app submission process including App Store Connect, TestFlight,
-                and App Review guidelines.
+                 {tSkills('appStore.desc')}
               </p>
             </div>
           </div>
@@ -781,15 +803,15 @@ export default function Home() {
           <div className="flex justify-between items-end mb-12">
             <div>
               <h2 className="text-3xl font-bold text-stone-900">
-                Web Projects
+                {tWeb('title')}
               </h2>
               <p className="mt-2 text-stone-600">
-                Backend systems & admin panels built with Laravel, Django, and more.
+                {tWeb('subtitle')}
               </p>
             </div>
             <div className="hidden md:flex items-center gap-2 text-sm text-stone-500">
               <span className="material-icons-outlined text-lg">view_list</span>
-              {webProjects.length} Projects
+              {tWeb('projectsCount', { count: webProjects.length })}
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -810,7 +832,7 @@ export default function Home() {
                     </span>
                   </div>
                   <p className="text-stone-600 text-sm mb-4 line-clamp-3">
-                    {project.description}
+                    {t(project.description)}
                   </p>
                   <div className="border-t border-orange-100 pt-4 mt-4">
                     <div className="flex items-center justify-between">
@@ -819,7 +841,7 @@ export default function Home() {
                         <span className="font-medium">{project.framework}</span>
                       </div>
                       <span className="text-xs text-[#c2410c] font-medium flex items-center gap-1 group-hover:gap-2 transition-all">
-                        View Details
+                        {t('Common.viewDetails')}
                         <span className="material-icons-outlined text-sm">arrow_forward</span>
                       </span>
                     </div>
@@ -847,15 +869,15 @@ export default function Home() {
           <div className="flex justify-between items-end mb-12">
             <div>
               <h2 className="text-3xl font-bold text-stone-900">
-                Mobile Projects
+                {tMobile('title')}
               </h2>
               <p className="mt-2 text-stone-600">
-                Cross-platform & native mobile apps built with Flutter and Java.
+                {tMobile('subtitle')}
               </p>
             </div>
             <div className="hidden md:flex items-center gap-2 text-sm text-stone-500">
               <span className="material-icons-outlined text-lg">smartphone</span>
-              {mobileProjects.length} Apps
+              {tMobile('appsCount', { count: mobileProjects.length })}
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -876,7 +898,7 @@ export default function Home() {
                     </span>
                   </div>
                   <p className="text-stone-600 text-sm mb-4 line-clamp-3">
-                    {project.description}
+                    {t(project.description)}
                   </p>
                   <div className="border-t border-orange-100 pt-4 mt-4">
                     <div className="flex items-center justify-between">
@@ -885,7 +907,7 @@ export default function Home() {
                         <span className="font-medium">{project.platform}</span>
                       </div>
                       <span className="text-xs text-blue-600 font-medium flex items-center gap-1 group-hover:gap-2 transition-all">
-                        View Details
+                        {t('Common.viewDetails')}
                         <span className="material-icons-outlined text-sm">arrow_forward</span>
                       </span>
                     </div>
@@ -919,13 +941,13 @@ export default function Home() {
           <div className="text-center mb-16">
             <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/80 backdrop-blur-sm border border-orange-200 text-sm font-medium text-[#c2410c] mb-4 shadow-sm">
               <span className="material-icons-outlined text-lg mr-2">photo_library</span>
-              Complete Documentation
+              {tGallery('badge')}
             </div>
             <h2 className="text-4xl md:text-5xl font-extrabold text-stone-900 mb-4">
-              Portfolio <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#c2410c] to-orange-500">Gallery</span>
+              {tGallery('titlePrefix')} <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#c2410c] to-orange-500">{tGallery('titleSuffix')}</span>
             </h2>
             <p className="mt-4 text-lg text-stone-600 max-w-2xl mx-auto">
-              Browse through my detailed project documentation showcasing the complete journey from concept to deployment.
+              {tGallery('description')}
             </p>
           </div>
 
@@ -957,8 +979,8 @@ export default function Home() {
                     <div className="absolute bottom-0 left-0 right-0 p-4">
                       <div className="flex items-center justify-between">
                         <div>
-                          <span className="text-white/70 text-xs uppercase tracking-wider">Documentation</span>
-                          <p className="text-white font-semibold text-lg">Page {num}</p>
+                          <span className="text-white/70 text-xs uppercase tracking-wider">{tGallery('documentation')}</span>
+                          <p className="text-white font-semibold text-lg">{tGallery('page', { num })}</p>
                         </div>
                         <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center backdrop-blur-sm">
                           <span className="material-icons-outlined text-white text-sm">arrow_forward</span>
@@ -975,13 +997,13 @@ export default function Home() {
 
           {/* Bottom CTA */}
           <div className="mt-16 text-center">
-            <p className="text-stone-500 mb-4">Want to see more of my work?</p>
+            <p className="text-stone-500 mb-4">{tGallery('wantMore')}</p>
             <a
               href="#contact"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white border border-orange-200 text-[#c2410c] font-semibold hover:bg-[#c2410c] hover:text-white hover:border-[#c2410c] transition-all duration-300 shadow-sm hover:shadow-lg"
             >
               <span className="material-icons-outlined text-lg">mail</span>
-              Get in Touch
+              {tGallery('getInTouch')}
             </a>
           </div>
         </div>
@@ -1005,31 +1027,40 @@ export default function Home() {
             </div>
             <div>
               <h2 className="text-3xl font-bold text-stone-900 mb-6">
-                Versatility is my Superpower
+                {tAbout('title')}
               </h2>
               <div className="space-y-4 text-stone-600 text-lg">
                 <p>
-                  My journey began with diving into <strong className="text-[#c2410c]">Native Java</strong>, which shaped my deep understanding of mobile application performance. As technology evolved, I focused my expertise on backend architecture, with a primary specialization in the PHP ecosystem <strong className="text-[#c2410c]">(Laravel)</strong>.
+                  {tAbout.rich('p1', {
+                    strongJava: (chunks) => <strong className="text-[#c2410c]">{chunks}</strong>,
+                    strongLaravel: (chunks) => <strong className="text-[#c2410c]">{chunks}</strong>
+                  })}
                 </p>
                 <p>
-                  However, I am not just a single-language developer. I have the technical flexibility (polyglot) to adapt to using <strong className="text-[#c2410c]">Django</strong>, <strong className="text-[#c2410c]">Node.js</strong>, or <strong className="text-[#c2410c]">Golang</strong> as needed for each project. Now, I bridge that robust backend logic with <strong className="text-[#c2410c]">Flutter</strong>, creating seamless and responsive cross-platform applications. In addition, I sometimes use <strong className="text-[#c2410c]">React</strong> as the front end.
+                  {tAbout.rich('p2', {
+                    strongDjango: (chunks) => <strong className="text-[#c2410c]">{chunks}</strong>,
+                    strongNode: (chunks) => <strong className="text-[#c2410c]">{chunks}</strong>,
+                    strongGolang: (chunks) => <strong className="text-[#c2410c]">{chunks}</strong>,
+                    strongFlutter: (chunks) => <strong className="text-[#c2410c]">{chunks}</strong>,
+                    strongReact: (chunks) => <strong className="text-[#c2410c]">{chunks}</strong>
+                  })}
                 </p>
               </div>
               <div className="mt-8 grid grid-cols-2 gap-4">
                 <div className="p-4 bg-orange-50 rounded-lg border-l-4 border-[#c2410c]">
                   <span className="block text-2xl font-bold text-stone-900">
-                    5+
+                    {tAbout('yearsExp')}
                   </span>
                   <span className="text-sm text-stone-500">
-                    Years Experience
+                    {tAbout('yearsExpLabel')}
                   </span>
                 </div>
                 <div className="p-4 bg-orange-50 rounded-lg border-l-4 border-stone-500">
                   <span className="block text-2xl font-bold text-stone-900">
-                    20+
+                    {tAbout('projectsDelivered')}
                   </span>
                   <span className="text-sm text-stone-500">
-                    Projects Delivered
+                    {tAbout('projectsDeliveredLabel')}
                   </span>
                 </div>
               </div>
@@ -1046,12 +1077,10 @@ export default function Home() {
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-[800px] h-[800px] bg-[#c2410c]/5 rounded-full blur-3xl pointer-events-none"></div>
         <div className="max-w-4xl mx-auto px-4 text-center relative z-10">
           <h2 className="text-4xl font-bold text-stone-900 mb-6">
-            Let&apos;s Build Something Amazing
+            {tContact('title')}
           </h2>
           <p className="text-xl text-stone-600 mb-10 max-w-2xl mx-auto">
-            I&apos;m currently open to new opportunities. Whether you have a
-            question or just want to say hi, I&apos;ll try my best to get back
-            to you!
+            {tContact('description')}
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4 mb-12">
             <a
@@ -1059,11 +1088,11 @@ export default function Home() {
               href="mailto:mkhalil26122000@gmail.com"
             >
               <span className="material-icons-outlined mr-2">email</span>
-              Send an Email
+              {tContact('sendEmail')}
             </a>
           </div>
           <div className="border-t border-stone-200 pt-10">
-            <p className="text-sm text-stone-500 mb-6">CONNECT WITH ME</p>
+            <p className="text-sm text-stone-500 mb-6">{tContact('connect')}</p>
             <div className="flex justify-center gap-6">
               <a
                 className="text-stone-400 hover:text-[#c2410c] transition-colors"
@@ -1111,7 +1140,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="bg-orange-50 py-8 border-t border-orange-200">
         <div className="max-w-7xl mx-auto px-4 text-center text-stone-500 text-sm">
-          <p>© 2026 Developer Portfolio - Muhammad Khalil Zhillullah</p>
+          <p>{tFooter('copyright')}</p>
         </div>
       </footer>
     </div>

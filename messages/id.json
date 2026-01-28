@@ -1,0 +1,199 @@
+{
+  "Navigation": {
+    "skills": "Keahlian",
+    "webProjects": "Proyek Web",
+    "mobileProjects": "Proyek Mobile",
+    "about": "Tentang",
+    "contact": "Hubungi Saya"
+  },
+  "Hero": {
+    "available": "Tersedia untuk proyek freelance",
+    "rolePrefix": "Backend & Mobile",
+    "roleSuffix": "Developer",
+    "description": "Saya merancang backend yang skalabel dengan <strongLaravel>Laravel</strongLaravel> dan membangun pengalaman seluler native menggunakan <strongFlutter>Flutter</strongFlutter>.",
+    "viewWork": "Lihat Karya Saya",
+    "contactMe": "Hubungi Saya"
+  },
+  "Skills": {
+    "title": "Keahlian Teknis",
+    "subtitle": "Teknologi inti yang saya gunakan untuk membangun solusi yang tangguh.",
+    "laravel": {
+      "title": "Laravel",
+      "desc": "Ahli dalam membangun RESTful API, Eloquent ORM, dan backend PHP yang skalabel. 11+ proyek terselesaikan."
+    },
+    "django": {
+      "title": "Django",
+      "desc": "Pengembangan berbasis Python dengan arsitektur MVT dan Django ORM untuk sistem akuntansi yang kompleks."
+    },
+    "nativeJava": {
+      "title": "Native Java",
+      "desc": "Pengetahuan mendalam tentang Android SDK dengan 3+ aplikasi dipublikasikan termasuk Griya Child di Google Play."
+    },
+    "flutter": {
+      "title": "Flutter",
+      "desc": "Aplikasi seluler lintas platform dengan UI yang indah. 6+ aplikasi Flutter termasuk Sosio Apps dan Go-Shuttle."
+    },
+    "mysql": {
+      "title": "MySQL",
+      "desc": "Manajemen database relasional dengan keahlian optimasi query, pengindeksan, dan pemodelan data."
+    },
+    "postgresql": {
+      "title": "PostgreSQL",
+      "desc": "Fitur PostgreSQL tingkat lanjut termasuk dukungan JSON, query kompleks, dan database berkinerja tinggi."
+    },
+    "webDeployment": {
+      "title": "Web Deployment",
+      "desc": "Konfigurasi server, pipeline CI/CD, dan deployment ke VPS, shared hosting, dan platform cloud."
+    },
+    "docker": {
+      "title": "Docker",
+      "desc": "Containerization dasar dengan Docker dan Docker Compose untuk lingkungan pengembangan dan deployment."
+    },
+    "playStore": {
+      "title": "Play Store",
+      "desc": "Publikasi aplikasi Android termasuk penandatanganan, optimasi listing, dan manajemen rilis di Google Play."
+    },
+    "appStore": {
+      "title": "App Store",
+      "desc": "Proses pengajuan aplikasi iOS termasuk App Store Connect, TestFlight, dan panduan Review Aplikasi."
+    }
+  },
+  "WebProjectsSection": {
+    "title": "Proyek Web",
+    "subtitle": "Sistem backend & panel admin yang dibangun dengan Laravel, Django, dan lainnya.",
+    "projectsCount": "{count} Proyek",
+    "viewDetails": "Lihat Detail"
+  },
+  "MobileProjectsSection": {
+    "title": "Proyek Mobile",
+    "subtitle": "Aplikasi seluler lintas platform & native yang dibangun dengan Flutter dan Java.",
+    "appsCount": "{count} Aplikasi",
+    "viewDetails": "Lihat Detail"
+  },
+  "PortfolioGallery": {
+    "badge": "Dokumentasi Lengkap",
+    "titlePrefix": "Galeri",
+    "titleSuffix": "Portofolio",
+    "description": "Telusuri dokumentasi proyek saya secara mendetail yang menampilkan perjalanan lengkap dari konsep hingga penerapan.",
+    "wantMore": "Ingin melihat lebih banyak karya saya?",
+    "getInTouch": "Hubungi Saya",
+    "page": "Halaman {num}",
+    "documentation": "Dokumentasi"
+  },
+  "About": {
+    "title": "Serba Bisa adalah Kekuatan Saya",
+    "p1": "Perjalanan saya dimulai dengan menyelami <strongJava>Native Java</strongJava>, yang membentuk pemahaman mendalam saya tentang kinerja aplikasi seluler. Seiring berkembangnya teknologi, saya memfokuskan keahlian saya pada arsitektur backend, dengan spesialisasi utama dalam ekosistem PHP <strongLaravel>(Laravel)</strongLaravel>.",
+    "p2": "Namun, saya bukan hanya pengembang satu bahasa. Saya memiliki fleksibilitas teknis (polyglot) untuk beradaptasi menggunakan <strongDjango>Django</strongDjango>, <strongNode>Node.js</strongNode>, atau <strongGolang>Golang</strongGolang> sesuai kebutuhan setiap proyek. Sekarang, saya menjembatani logika backend yang tangguh itu dengan <strongFlutter>Flutter</strongFlutter>, menciptakan aplikasi lintas platform yang mulus dan responsif. Selain itu, saya terkadang menggunakan <strongReact>React</strongReact> sebagai front end.",
+    "yearsExp": "5+",
+    "yearsExpLabel": "Tahun Pengalaman",
+    "projectsDelivered": "20+",
+    "projectsDeliveredLabel": "Proyek Terselesaikan"
+  },
+  "Contact": {
+    "title": "Mari Bangun Sesuatu yang Luar Biasa",
+    "description": "Saat ini saya terbuka untuk peluang baru. Baik Anda memiliki pertanyaan atau hanya ingin menyapa, saya akan mencoba yang terbaik untuk membalas Anda!",
+    "sendEmail": "Kirim Email",
+    "connect": "HUBUNGI SAYA"
+  },
+  "Footer": {
+    "copyright": "© 2026 Portofolio Developer - Muhammad Khalil Zhillullah"
+  },
+  "Common": {
+    "close": "Tutup",
+    "description": "Deskripsi",
+    "framework": "Framework",
+    "database": "Database",
+    "platform": "Platform",
+    "techStack": "Tech Stack",
+    "viewDetails": "Lihat Detail"
+  },
+  "GalleryDialog": {
+    "pageOf": "Halaman {current} dari {total}"
+  },
+  "Projects": {
+    "web": {
+      "1": {
+        "title": "Gadaiku Admin",
+        "description": "Merancang dan memimpin tim teknis pada proses digitalisasi layanan gadai konvensional ke platform digital. Membangun sistem administrasi (CMS) menggunakan Laravel 12 dan React untuk manajemen layanan gadai."
+      },
+      "2": {
+        "title": "Sosio Apps Admin",
+        "description": "Membangun dan mengelola infrastruktur backend menggunakan Laravel 10 untuk mendukung ekosistem SOSIO. Mengintegrasikan arsitektur microservices dengan Python (Flask) untuk analisis sentimen dan layanan Golang untuk klasifikasi pesan."
+      },
+      "3": {
+        "title": "HRMS (Human Capital System)",
+        "description": "Aplikasi perangkat lunak yang membantu organisasi mengelola semua fungsi HR mulai dari perekrutan dan orientasi hingga pensiun. Termasuk fitur penggajian karyawan beserta perhitungan PPh 21."
+      },
+      "4": {
+        "title": "Pincetar",
+        "description": "Sistem yang digunakan di BPR Jatim atau Bank UMKM Jatim untuk mengelola data pengajuan pinjaman dari nasabah. Termasuk proses perhitungan skor dan approval untuk setiap pengajuan."
+      },
+      "5": {
+        "title": "Datawarehouse (DWH)",
+        "description": "Sistem turunan dari Pincetar untuk mengelola pengajuan kredit KKB (Kredit Kendaraan Bermotor). Terdapat fitur asuransi dengan alur registrasi, pengajuan klaim, pembayaran premi hingga pembatalan."
+      },
+      "6": {
+        "title": "Sistem Akuntansi",
+        "description": "Sistem akuntansi untuk mengelola, mencatat, dan melaporkan transaksi keuangan perusahaan. Fitur utama termasuk penulisan jurnal untuk Kas, Bank, dan Memorial serta fitur General Ledger dan laporan keuangan."
+      },
+      "7": {
+        "title": "IPM (Indeks Pembangunan Manusia)",
+        "description": "Sistem untuk mengukur capaian pembangunan manusia berdasarkan kualitas hidup. Digunakan oleh Pemprov Jatim untuk mempermudah pendataan serta perhitungan nilai IPM."
+      },
+      "8": {
+        "title": "Si Pantau Balita Backoffice",
+        "description": "Sistem untuk memantau pertumbuhan balita. Memudahkan karyawan puskesmas melakukan monitoring data yang telah diinputkan melalui sistem berbasis mobile."
+      },
+      "9": {
+        "title": "Backoffice Pengajuan Pinjaman",
+        "description": "Admin panel berbasis website untuk mengelola data-data pengajuan pinjaman dari calon nasabah."
+      },
+      "10": {
+        "title": "POS Apotek",
+        "description": "Sistem Point of Sale untuk apotek yang berada di Kabupaten Bondowoso Provinsi Jawa Timur. Memberikan kemudahan untuk apoteker dalam manajemen stok obat dan transaksi."
+      },
+      "11": {
+        "title": "Tapelabu",
+        "description": "Aplikasi berbasis website yang berfungsi sebagai pengingat/reminder ibu hamil untuk meminum obat. Pengingat dikirimkan ke masing-masing pasien menggunakan Whatsapp secara otomatis."
+      }
+    },
+    "mobile": {
+      "1": {
+        "title": "Sosio Apps",
+        "description": "Mengembangkan dan mengoptimalkan aplikasi mobile SOSIO untuk manajemen stakeholder yang efisien. Bertanggung jawab dalam implementasi fitur Komunikasi dan Site Tension untuk monitoring aktivitas secara real-time."
+      },
+      "2": {
+        "title": "Go-Shuttle",
+        "description": "Aplikasi yang memudahkan pengguna untuk melakukan pemesanan tiket travel. Aplikasi ini digunakan oleh perusahaan Go-Shuttle yang terletak di Kota Bandung."
+      },
+      "3": {
+        "title": "SI GABAN BPBD Bondowoso",
+        "description": "Aplikasi mitigasi kebencanaan yang fokus pada platform mobile. Masyarakat dapat mendapatkan informasi mengenai kebencanaan dan melaporkan kejadian bencana alam kepada BPBD Bondowoso."
+      },
+      "4": {
+        "title": "Finandly",
+        "description": "Aplikasi mobile untuk setiap individu melakukan mencatatan keuangan pribadi. Juga terdapat fitur untuk mencapai target/goals dari tiap individu dan artikel tentang ekonomi."
+      },
+      "5": {
+        "title": "Si Pantau Balita",
+        "description": "Sistem android untuk masyarakat melakukan pengecekan status gizi pada balita. Menggunakan metode perhitungan forward chaining untuk melakukan proses pendeteksian status gizi."
+      },
+      "6": {
+        "title": "Pengajuan Kredit BPR",
+        "description": "Aplikasi yang memudahkan nasabah dari Bank UMKM Jatim yang ingin melakukan pengajuan kredit secara online. Yaitu dengan hanya menggunakan sebuah handphone pengguna sudah bisa melakukan pinjaman."
+      },
+      "7": {
+        "title": "Gianesia",
+        "description": "Aplikasi untuk membantu kita melakukan meditasi. Di dalam aplikasi ini terdapat audio pendukung untuk pengguna yang ingin bermeditasi tapi sulit untuk melakukannya."
+      },
+      "8": {
+        "title": "BCD19",
+        "description": "Aplikasi Android yang berfungsi sebagai penyedia informasi terbaru tentang Covid yang berada di Kabupaten Bondowoso. Digunakan oleh DINKES Bondowoso untuk update mengenai data covid19."
+      },
+      "9": {
+        "title": "Griya Child",
+        "description": "Aplikasi untuk mendeteksi tumbuh kembang anak yang disertai dengan stimulasi dan intervensi. Aplikasi ini berguna untuk mengecek status gizi anak dan melihat riwayat tumbuh kembang anak."
+      }
+    }
+  }
+}

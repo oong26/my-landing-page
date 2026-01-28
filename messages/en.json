@@ -1,0 +1,199 @@
+{
+  "Navigation": {
+    "skills": "Skills",
+    "webProjects": "Web Projects",
+    "mobileProjects": "Mobile Projects",
+    "about": "About",
+    "contact": "Contact Me"
+  },
+  "Hero": {
+    "available": "Available for freelance projects",
+    "rolePrefix": "Backend & Mobile",
+    "roleSuffix": "Developer",
+    "description": "I architect scalable backends with <strongLaravel>Laravel</strongLaravel> and build native mobile experiences using <strongFlutter>Flutter</strongFlutter>.",
+    "viewWork": "View My Work",
+    "contactMe": "Contact Me"
+  },
+  "Skills": {
+    "title": "Technical Expertise",
+    "subtitle": "Core technologies I use to build robust solutions.",
+    "laravel": {
+      "title": "Laravel",
+      "desc": "Expert in building RESTful APIs, Eloquent ORM, and scalable PHP backends. 11+ projects delivered."
+    },
+    "django": {
+      "title": "Django",
+      "desc": "Python-based development with MVT architecture and Django ORM for complex accounting systems."
+    },
+    "nativeJava": {
+      "title": "Native Java",
+      "desc": "Deep knowledge of Android SDK with 3+ apps published including Griya Child on Google Play."
+    },
+    "flutter": {
+      "title": "Flutter",
+      "desc": "Cross-platform mobile apps with beautiful UIs. 6+ Flutter apps including Sosio Apps and Go-Shuttle."
+    },
+    "mysql": {
+      "title": "MySQL",
+      "desc": "Relational database management with query optimization, indexing, and data modeling expertise."
+    },
+    "postgresql": {
+      "title": "PostgreSQL",
+      "desc": "Advanced PostgreSQL features including JSON support, complex queries, and high-performance databases."
+    },
+    "webDeployment": {
+      "title": "Web Deployment",
+      "desc": "Server configuration, CI/CD pipelines, and deployment to VPS, shared hosting, and cloud platforms."
+    },
+    "docker": {
+      "title": "Docker",
+      "desc": "Basic containerization with Docker and Docker Compose for development and deployment environments."
+    },
+    "playStore": {
+      "title": "Play Store",
+      "desc": "Android app publishing including signing, listing optimization, and release management on Google Play."
+    },
+    "appStore": {
+      "title": "App Store",
+      "desc": "iOS app submission process including App Store Connect, TestFlight, and App Review guidelines."
+    }
+  },
+  "WebProjectsSection": {
+    "title": "Web Projects",
+    "subtitle": "Backend systems & admin panels built with Laravel, Django, and more.",
+    "projectsCount": "{count} Projects",
+    "viewDetails": "View Details"
+  },
+  "MobileProjectsSection": {
+    "title": "Mobile Projects",
+    "subtitle": "Cross-platform & native mobile apps built with Flutter and Java.",
+    "appsCount": "{count} Apps",
+    "viewDetails": "View Details"
+  },
+  "PortfolioGallery": {
+    "badge": "Complete Documentation",
+    "titlePrefix": "Portfolio",
+    "titleSuffix": "Gallery",
+    "description": "Browse through my detailed project documentation showcasing the complete journey from concept to deployment.",
+    "wantMore": "Want to see more of my work?",
+    "getInTouch": "Get in Touch",
+    "page": "Page {num}",
+    "documentation": "Documentation"
+  },
+  "About": {
+    "title": "Versatility is my Superpower",
+    "p1": "My journey began with diving into <strongJava>Native Java</strongJava>, which shaped my deep understanding of mobile application performance. As technology evolved, I focused my expertise on backend architecture, with a primary specialization in the PHP ecosystem <strongLaravel>(Laravel)</strongLaravel>.",
+    "p2": "However, I am not just a single-language developer. I have the technical flexibility (polyglot) to adapt to using <strongDjango>Django</strongDjango>, <strongNode>Node.js</strongNode>, or <strongGolang>Golang</strongGolang> as needed for each project. Now, I bridge that robust backend logic with <strongFlutter>Flutter</strongFlutter>, creating seamless and responsive cross-platform applications. In addition, I sometimes use <strongReact>React</strongReact> as the front end.",
+    "yearsExp": "5+",
+    "yearsExpLabel": "Years Experience",
+    "projectsDelivered": "20+",
+    "projectsDeliveredLabel": "Projects Delivered"
+  },
+  "Contact": {
+    "title": "Let's Build Something Amazing",
+    "description": "I'm currently open to new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!",
+    "sendEmail": "Send an Email",
+    "connect": "CONNECT WITH ME"
+  },
+  "Footer": {
+    "copyright": "© 2026 Developer Portfolio - Muhammad Khalil Zhillullah"
+  },
+  "Common": {
+    "close": "Close",
+    "description": "Description",
+    "framework": "Framework",
+    "database": "Database",
+    "platform": "Platform",
+    "techStack": "Tech Stack",
+    "viewDetails": "View Details"
+  },
+  "GalleryDialog": {
+    "pageOf": "Page {current} of {total}"
+  },
+  "Projects": {
+    "web": {
+      "1": {
+        "title": "Gadaiku Admin",
+        "description": "Designing and leading the technical team in the process of digitizing conventional pawn services to a digital platform. Building an administration system (CMS) using Laravel 12 and React for pawn service management."
+      },
+      "2": {
+        "title": "Sosio Apps Admin",
+        "description": "Building and managing backend infrastructure using Laravel 10 to support the SOSIO ecosystem. Integrating microservices architecture with Python (Flask) for sentiment analysis and Golang services for message classification."
+      },
+      "3": {
+        "title": "HRMS (Human Capital System)",
+        "description": "Software application that helps organizations manage all HR functions from recruitment and orientation to retirement. Includes employee payroll features along with PPh 21 calculations."
+      },
+      "4": {
+        "title": "Pincetar",
+        "description": "System used at BPR Jatim or Bank UMKM Jatim to manage loan application data from customers. Includes scoring and approval processes for each application."
+      },
+      "5": {
+        "title": "Datawarehouse (DWH)",
+        "description": "Derivative system from Pincetar to manage KKB (Motor Vehicle Loan) credit applications. Features insurance with registration flow, claim submission, premium payment, to cancellation."
+      },
+      "6": {
+        "title": "Accounting System",
+        "description": "Accounting system to manage, record, and report company financial transactions. Main features include journal entry for Cash, Bank, and Memorial as well as General Ledger and financial report features."
+      },
+      "7": {
+        "title": "IPM (Human Development Index)",
+        "description": "System to measure human development achievements based on quality of life. Used by the East Java Provincial Government to facilitate data collection and IPM value calculation."
+      },
+      "8": {
+        "title": "Si Pantau Balita Backoffice",
+        "description": "System to monitor toddler growth. Facilitates puskesmas employees to monitor data that has been input through the mobile-based system."
+      },
+      "9": {
+        "title": "Loan Application Backoffice",
+        "description": "Website-based admin panel to manage loan application data from prospective customers."
+      },
+      "10": {
+        "title": "Pharmacy POS",
+        "description": "Point of Sale system for pharmacies located in Bondowoso Regency, East Java Province. Provides ease for pharmacists in drug stock management and transactions."
+      },
+      "11": {
+        "title": "Tapelabu",
+        "description": "Website-based application that functions as a reminder for pregnant women to take medicine. Reminders are sent to each patient using Whatsapp automatically."
+      }
+    },
+    "mobile": {
+      "1": {
+        "title": "Sosio Apps",
+        "description": "Developing and optimizing the SOSIO mobile application for efficient stakeholder management. Responsible for implementing Communication and Site Tension features for real-time activity monitoring."
+      },
+      "2": {
+        "title": "Go-Shuttle",
+        "description": "Application that makes it easier for users to book travel tickets. This application is used by the Go-Shuttle company located in Bandung."
+      },
+      "3": {
+        "title": "SI GABAN BPBD Bondowoso",
+        "description": "Disaster mitigation application focused on the mobile platform. The public can get information about disasters and report natural disaster events to BPBD Bondowoso."
+      },
+      "4": {
+        "title": "Finandly",
+        "description": "Mobile application for individuals to record personal finances. Also features goals for each individual and articles about the economy."
+      },
+      "5": {
+        "title": "Si Pantau Balita",
+        "description": "Android system for the community to check nutritional status in toddlers. Uses forward chaining calculation method to detect nutritional status."
+      },
+      "6": {
+        "title": "BPR Credit Application",
+        "description": "Application that facilitates customers of Bank UMKM Jatim who want to apply for credit online. By just using a mobile phone, users can make loans."
+      },
+      "7": {
+        "title": "Gianesia",
+        "description": "Application to help us meditate. Inside this application there is supporting audio for users who want to meditate but find it difficult to do so."
+      },
+      "8": {
+        "title": "BCD19",
+        "description": "Android application that functions as a provider of the latest information about Covid located in Bondowoso Regency. Used by DINKES Bondowoso for updates regarding covid19 data."
+      },
+      "9": {
+        "title": "Griya Child",
+        "description": "Application to detect child development accompanied by stimulation and intervention. This application is useful for checking child nutritional status and viewing child development history."
+      }
+    }
+  }
+}
