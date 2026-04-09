@@ -141,18 +141,22 @@
         "description": "Sistem untuk mengukur capaian pembangunan manusia berdasarkan kualitas hidup. Digunakan oleh Pemprov Jatim untuk mempermudah pendataan serta perhitungan nilai IPM."
       },
       "8": {
+        "title": "ERP",
+        "description": "Sistem manajemen terintegrasi untuk mengotomatisasi proses bisnis perusahaan. Saya bertanggung jawab mengelola dan mengembangkan modul utama seperti Akuntansi, Inventori, Perpajakan, dan Manajemen Proyek (RAB). Fokus utama meliputi optimasi kode legacy, pengembangan fitur pelaporan keuangan kustom, dan memastikan sinkronisasi data antar departemen."
+      },
+      "9": {
         "title": "Si Pantau Balita Backoffice",
         "description": "Sistem untuk memantau pertumbuhan balita. Memudahkan karyawan puskesmas melakukan monitoring data yang telah diinputkan melalui sistem berbasis mobile."
       },
-      "9": {
+      "10": {
         "title": "Backoffice Pengajuan Pinjaman",
         "description": "Admin panel berbasis website untuk mengelola data-data pengajuan pinjaman dari calon nasabah."
       },
-      "10": {
+      "11": {
         "title": "POS Apotek",
         "description": "Sistem Point of Sale untuk apotek yang berada di Kabupaten Bondowoso Provinsi Jawa Timur. Memberikan kemudahan untuk apoteker dalam manajemen stok obat dan transaksi."
       },
-      "11": {
+      "12": {
         "title": "Tapelabu",
         "description": "Aplikasi berbasis website yang berfungsi sebagai pengingat/reminder ibu hamil untuk meminum obat. Pengingat dikirimkan ke masing-masing pasien menggunakan Whatsapp secara otomatis."
       }

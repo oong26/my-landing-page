@@ -141,18 +141,22 @@
         "description": "System to measure human development achievements based on quality of life. Used by the East Java Provincial Government to facilitate data collection and IPM value calculation."
       },
       "8": {
+        "title": "ERP",
+        "description": "A comprehensive integrated management system designed to streamline business processes. I was responsible for maintaining and developing core modules including Accounting, Inventory, Taxation, and Project Management (RAB). Key tasks involved optimizing legacy code, developing custom features for financial reporting, and ensuring data synchronicity across departments."
+      },
+      "9": {
         "title": "Si Pantau Balita Backoffice",
         "description": "System to monitor toddler growth. Facilitates puskesmas employees to monitor data that has been input through the mobile-based system."
       },
-      "9": {
+      "10": {
         "title": "Loan Application Backoffice",
         "description": "Website-based admin panel to manage loan application data from prospective customers."
       },
-      "10": {
+      "11": {
         "title": "Pharmacy POS",
         "description": "Point of Sale system for pharmacies located in Bondowoso Regency, East Java Province. Provides ease for pharmacists in drug stock management and transactions."
       },
-      "11": {
+      "12": {
         "title": "Tapelabu",
         "description": "Website-based application that functions as a reminder for pregnant women to take medicine. Reminders are sent to each patient using Whatsapp automatically."
       }
